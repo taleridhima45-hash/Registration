@@ -1,0 +1,42 @@
+body{
+background-color: lightblue;
+font-family: Arial, sans-serif;
+text-align: center;
+margin: 20px;
+padding: 10px;
+}
+h1{
+color: darkblue;
+}
+h2{
+color: green;
+}
+p{
+color: black;
+font-size:18px;
+}
+a{
+color: white;
+background-color:blue;
+padding:10px;
+}
+a:link{
+color:blue;
+}
+table{
+with:80%;
+margin:auto;
+border-collapse: collapse;
+}
+table,td,th{
+border:2px solid black;
+}
+th{
+background-color:navy;
+color:white;
+}
+th,td{
+padding:10px;
+text-align:center:
+} 
+
